@@ -84,13 +84,5 @@ Order Details ↔ Sales Target using Category
 
 Ensured relationships are active and correctly defined.
 
-# 📐 Data Model
-The final data model includes:
-
-Fact table: Orders Data
-
-Dimension tables: List of Orders, Order Details, Sales Target
-
-One‑to‑many relationships based on business keys
 # 🚀 Out come
 This release includes the complete Power BI solution for the E‑commerce Data Transformation & Data Modeling assignment. The project demonstrates end‑to‑end data preparation, cleansing, merging, aggregation, and relationship modeling using Power Query and Power BI Desktop.
