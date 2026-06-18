@@ -85,4 +85,4 @@ Order Details ↔ Sales Target using Category
 Ensured relationships are active and correctly defined.
 
 # 🚀 Out come
-This release includes the complete Power BI solution for the E‑commerce Data Transformation & Data Modeling assignment. The project demonstrates end‑to‑end data preparation, cleansing, merging, aggregation, and relationship modeling using Power Query and Power BI Desktop.
+This release includes the complete Power BI solution for the E‑commerce Data Transformation & Data Modeling. The project demonstrates end‑to‑end data preparation, cleansing, merging, aggregation, and relationship modeling using Power Query and Power BI Desktop.
